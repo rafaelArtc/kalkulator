@@ -1,0 +1,70 @@
+body{
+    font-family:Arial,sans-serif ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #7d7d7d, #b8b8b8);
+}
+.calculator{
+    background: #312e2e;
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+}
+#display{
+    height: 55px;
+    font-size: 23px;
+    text-align: right;/*hasil muncul dari kanan*/
+    margin-bottom: 13px;/*jarak dari display dan button*/
+    padding: 23px;
+    border: none;
+    background: #3a3a3a;
+    color: white;
+    border-radius: 25px;
+    outline: none;
+}
+.buttons{
+    display: grid;
+    grid-template-columns: repeat(4,70px);/*mangatur panjang herizontal*/
+    gap: 14px;/*jarak antar tombol*/
+}
+button{
+    height: 70px;/*mngatur panjang tombol vertikal*/
+    font-size: 22px;
+    border: none;
+    border-radius: 50%;
+    background: #3a3a3a;
+    color: white;
+    cursor: pointer;
+    transition:transform 0.12222s,background 0.3s;
+
+}
+button:hover{
+    background: #605959;
+}
+button:active{
+    transform: scale(0.9);/*delay sentuhan pada tombol*/
+}
+button.func{
+    background: #ff9800;
+    color: white;
+}
+button.equal{
+    background-color: greenyellow;
+}
+button.func:hover{
+    background: #664b23;/*mengganti warna saat kursor diarahkan pada id func*/
+}
+button.equal{
+    background: #00c853;
+    color: white;
+}
+button.equal:hover {
+    background: #30633b;
+    color: rgb(255, 255, 255);
+}
+button.zero{
+    grid-column: span 3;
+    border-radius: 35px;
+}
